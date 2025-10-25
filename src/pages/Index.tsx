@@ -1,4 +1,5 @@
 import FloatingPetals from "@/components/FloatingPetals";
+import KarumiDecorations from "@/components/KarumiDecorations";
 import InvitationHero from "@/components/InvitationHero";
 import PhotoSection from "@/components/PhotoSection";
 import PartyDetails from "@/components/PartyDetails";
@@ -10,6 +11,7 @@ const Index = () => {
   return (
     <div className="relative min-h-screen bg-background overflow-hidden">
       <FloatingPetals />
+      <KarumiDecorations />
       
       <main className="relative z-10">
         <InvitationHero childName="Your Child" />
