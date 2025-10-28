@@ -39,7 +39,7 @@ const RsvpSection = () => {
 
           <div className="pt-6 space-y-2">
             <p className="text-sm text-muted-foreground">
-              Please respond by April 1st, 2025
+              Please respond
             </p>
             <p className="text-xs text-muted-foreground">
               For any questions, feel free to reach out to us

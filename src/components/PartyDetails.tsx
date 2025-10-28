@@ -1,5 +1,6 @@
 import { Calendar, Clock, MapPin } from "lucide-react";
 import { Card } from "@/components/ui/card";
+import kurumi from "@/assets/kurumi.png";
 
 interface PartyDetailsProps {
   date?: string;
@@ -8,12 +9,19 @@ interface PartyDetailsProps {
 }
 
 const PartyDetails = ({ 
-  date = "Saturday, April 15, 2025", 
-  time = "2:00 PM - 5:00 PM",
-  venue = "123 Cherry Blossom Lane, Garden City"
+  date = "Monday, November 3, 2025", 
+  time = "4:00 PM - 7:00 PM",
+  venue = "Niyayos 1 Calintaan Occidental, Mindoro"
 }: PartyDetailsProps) => {
   return (
-    <section className="py-16 px-4 bg-secondary/30">
+    <section className="relative py-16 px-4 bg-secondary/30 overflow-hidden">
+      {/* Animated Kurumi Cartoon */}
+      <img
+        src={kurumi}
+        alt="Kurumi"
+        className="absolute top-4 right-4 w-24 h-24 animate-bounce-slow"
+      />
+
       <div className="max-w-4xl mx-auto space-y-8">
         <div className="text-center space-y-4 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground">
@@ -23,9 +31,10 @@ const PartyDetails = ({
         </div>
 
         <div className="grid md:grid-cols-3 gap-6 mt-12">
-          <Card className="p-8 text-center space-y-4 border-2 hover:shadow-soft transition-all hover:-translate-y-1 bg-card animate-fade-in">
-            <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent">
-              <Calendar className="w-8 h-8 text-accent-foreground" />
+          {/* Date Card */}
+          <Card className="relative p-8 text-center space-y-4 border-2 hover:shadow-soft transition-all hover:-translate-y-1 bg-gradient-to-br from-pink-200/50 to-pink-300/30 animate-fade-in">
+            <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-accent shadow-md animate-bounce">
+              <Calendar className="w-10 h-10 text-accent-foreground" />
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Date</h3>
@@ -33,9 +42,10 @@ const PartyDetails = ({
             </div>
           </Card>
 
-          <Card className="p-8 text-center space-y-4 border-2 hover:shadow-soft transition-all hover:-translate-y-1 bg-card animate-fade-in" style={{ animationDelay: "0.1s" }}>
-            <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent">
-              <Clock className="w-8 h-8 text-accent-foreground" />
+          {/* Time Card */}
+          <Card className="relative p-8 text-center space-y-4 border-2 hover:shadow-soft transition-all hover:-translate-y-1 bg-gradient-to-br from-green-200/50 to-green-300/30 animate-fade-in" style={{ animationDelay: "0.1s" }}>
+            <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-accent shadow-md animate-bounce">
+              <Clock className="w-10 h-10 text-accent-foreground" />
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Time</h3>
@@ -43,9 +53,10 @@ const PartyDetails = ({
             </div>
           </Card>
 
-          <Card className="p-8 text-center space-y-4 border-2 hover:shadow-soft transition-all hover:-translate-y-1 bg-card animate-fade-in" style={{ animationDelay: "0.2s" }}>
-            <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent">
-              <MapPin className="w-8 h-8 text-accent-foreground" />
+          {/* Venue Card */}
+          <Card className="relative p-8 text-center space-y-4 border-2 hover:shadow-soft transition-all hover:-translate-y-1 bg-gradient-to-br from-blue-200/50 to-blue-300/30 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-accent shadow-md animate-bounce">
+              <MapPin className="w-10 h-10 text-accent-foreground" />
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Venue</h3>
