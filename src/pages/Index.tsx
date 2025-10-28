@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState } from "react"; 
 import FloatingPetals from "@/components/FloatingPetals";
 import KarumiDecorations from "@/components/KarumiDecorations";
 import InvitationHero from "@/components/InvitationHero";
@@ -17,87 +17,6 @@ const Index = () => {
     setExplode(true);
     setTimeout(() => setShowContent(true), 800);
   };
-
-  const celebrationCards = [
-    {
-      title: "7th Bills",
-      icon: "📜",
-      items: [
-        "Ninang Caryl Ulay",
-        "Ninang Mayflor Jarminan",
-        "Ninang Maddonna Leobrera",
-        "Ninang Lovely Bueno",
-        "Ninang Rosegie Zurieta",
-        "Ninong Jowel Paña",
-        "Tita Ninang - Ezile Jane Aguilar",
-      ],
-    },
-    {
-      title: "7th Shoes",
-      icon: "👟",
-      items: [
-        "Tita Jelaida Perez",
-        "Tita Neva Jean Perez",
-        "Tita Raquel Manalastas",
-        "Tito Jimboy Muñez",
-        "Jenny Ann Hizon",
-        "Hailey Solinap",
-        "Crizel Queen Peñaflor",
-      ],
-    },
-    {
-      title: "7th Gifts",
-      icon: "🎁",
-      items: [
-        "Ninong Jushua Durante",
-        "Ninang Marinhel Obsanga",
-        "Ninong Jefferson Martizano",
-        "Clarrisa Floro",
-        "Khezia Cañares",
-        "Annabelle Ronquillo",
-        "Ma'am Vanessa Rivero",
-      ],
-    },
-    {
-      title: "7th Dress",
-      icon: "👗",
-      items: [
-        "Gea Hayawon",
-        "Ashvy Perez",
-        "Shainah Sora",
-        "Edria Ladringan",
-        "Savannah Ladringan",
-        "Briana Calay",
-        "Agatha Tanglao",
-      ],
-    },
-    {
-      title: "7th Dance",
-      icon: "💃",
-      items: [
-        "Alfred Ulay",
-        "Miguel Palomino",
-        "AJ Ronquillo",
-        "Marcos Maverick Gallardo",
-        "Ajhay Candelario",
-        "Calvin Keiper Leobrera",
-        "Kent Johann Hizon",
-      ],
-    },
-    {
-      title: "7th Message",
-      icon: "💌",
-      items: [
-        "Papa Vincent Apolinario",
-        "Daddy Henry Mirasol",
-        "Daddy Eduardo Ladringan",
-        "Nanay Aida Perez",
-        "Nanay Jenneth Aguilar",
-        "Lola Yolanda Apolinario",
-        "Lola Cresilda Apolinario",
-      ],
-    },
-  ];
 
   return (
     <div className="relative min-h-screen bg-background overflow-hidden">
@@ -188,46 +107,9 @@ const Index = () => {
 
           <PartyDetails
             date="Monday, November 3, 2025"
-            time="4:00 PM - 7:00 P.M."
+            time="4:00 P.M. - 7:00 P.M."
             venue="Niyayos 1, Poblacion, Calintaan, Occidental Mindoro"
           />
-
-          {/* 7th Items Card List */}
-          <section className="mt-8 px-4 sm:px-8 font-poppins">
-            <h2 className="text-3xl font-bold text-center mb-6 text-pink-600 animate-fade-in">
-              7th Celebration List
-            </h2>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-              {celebrationCards.map((card) => (
-                <div
-                  key={card.title}
-                  className="relative bg-card/70 backdrop-blur-lg rounded-xl p-6 shadow-lg flex flex-col gap-4 hover:shadow-xl hover:-translate-y-1 transition-transform duration-300 animate-fade-in"
-                >
-                  <img
-                    src={kurumi}
-                    alt="Kurumi"
-                    className="absolute top-2 right-2 w-16 h-16 animate-bounce-slow"
-                  />
-
-                  <div className="flex items-center gap-4">
-                    <div className="text-4xl animate-bounce">{card.icon}</div>
-                    <div>
-                      <div className="text-lg font-semibold">{card.title}</div>
-                    </div>
-                  </div>
-
-                  <ul className="mt-3 text-base text-gray-700 pl-10 list-disc space-y-1">
-                    {card.items.map((item, idx) => (
-                      <li key={idx} className="animate-fade-in-slow">
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </section>
 
           <RsvpSection />
         </main>
