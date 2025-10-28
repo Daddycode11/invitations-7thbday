@@ -188,8 +188,8 @@ const Index = () => {
 
           <PartyDetails
             date="Monday, November 3, 2025"
-            time="4:00 PM - 7:00 PM"
-            venue="Niyayos 1 Poblacion Calintaan Occidental, Mindoro"
+            time="4:00 PM - 7:00 P.M."
+            venue="Niyayos 1, Poblacion, Calintaan, Occidental Mindoro"
           />
 
           {/* 7th Items Card List */}
